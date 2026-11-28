@@ -1,0 +1,74 @@
+name: Collect Taichung air data
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      backfill_hours:
+        description: 'Optional: backfill 1-72 hours'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: taichung-air-data
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install
+        run: python -m pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m pytest -q
+      - name: Collect public data
+        id: collect
+        continue-on-error: true
+        env:
+          BACKFILL_HOURS: ${{ inputs.backfill_hours }}
+        run: |
+          if [ -n "$BACKFILL_HOURS" ]; then
+            python main.py --backfill-hours "$BACKFILL_HOURS"
+          else
+            python main.py
+          fi
+      - name: Publish changed CSV data and checkpoints
+        if: always() && steps.collect.outcome != 'skipped'
+        run: |
+          git add -A data/stations.csv data/latest.csv data/station_distribution.csv data/processed data/hourly
+          if [ -d data/flags ]; then git add data/flags; fi
+          if [ -f data/revisions.csv ]; then git add data/revisions.csv; fi
+          if git diff --cached --quiet; then
+            echo "No CSV changes; no commit."
+            exit 0
+          fi
+          git add data/state.json data/quality/latest.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: update Taichung air observations"
+          git push origin HEAD
+      - name: Upload raw evidence and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: air-run-${{ github.run_id }}
+          path: |
+            data/raw/
+            data/quality/latest.json
+            logs/
+          retention-days: 7
+          if-no-files-found: warn
+      - name: Report partial failure
+        if: always() && steps.collect.outcome == 'failure'
+        run: exit 1

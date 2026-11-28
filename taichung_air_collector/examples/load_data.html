@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<title>臺中市 PM2.5 CSV 載入範例</title>
+<style>body{font:16px system-ui;max-width:1000px;margin:40px auto;padding:20px}table{border-collapse:collapse;width:100%}th,td{text-align:left;border-bottom:1px solid #ddd;padding:10px}p{line-height:1.7}</style>
+<h1>臺中市空氣網觀測資料</h1>
+<p id="status">正在載入 CSV…</p>
+<p>數值為各站最新保存的 API 時槽資料，請同時檢查觀測時間。微型感測器容易受環境干擾。資料來源：<a href="https://wot.moenv.gov.tw/">環境部 aiR 空氣網</a>。</p>
+<table><thead><tr><th>測站</th><th>行政區</th><th>PM2.5（μg/m³）</th><th>觀測時槽（臺灣時間）</th></tr></thead><tbody></tbody></table>
+<script type="module">
+import * as d3 from 'https://cdn.jsdelivr.net/npm/d3@7/+esm';
+const nullable = v => v.trim() === '' ? null : Number(v);
+try {
+  const rows = await d3.csv('../data/latest.csv', r => ({
+    ...r, lon: nullable(r.lon), lat: nullable(r.lat),
+    aqi: nullable(r.aqi), pm25: nullable(r.pm25), pm10: nullable(r.pm10), o3: nullable(r.o3),
+    observedTime: new Date(r.timestamp), collectedTime: new Date(r.collected_at)
+  }));
+  window.loadedRows = rows;
+  d3.select('#status').text(`已載入 ${rows.length} 個測站，以下顯示前 20 站。缺值保留 null，真實 0 值保留。`);
+  d3.select('tbody').selectAll('tr').data(rows.slice(0,20)).join('tr')
+    .selectAll('td').data(r => [r.name,r.district,r.pm25 ?? '缺值',r.timestamp]).join('td').text(d => d);
+} catch (error) {
+  document.querySelector('#status').textContent = '載入失敗：' + error.message;
+  window.loadError = String(error);
+}
+</script>
+</html>

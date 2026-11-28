@@ -1,0 +1,180 @@
+{
+  "origin": "https://wot.moenv.gov.tw/",
+  "evidence": [
+    {
+      "file": "government_1h.json",
+      "bytes": 415074,
+      "sha256": "549266415e5aa15ecd25093622c777d93ec26a3786506560e925fd1997353736",
+      "saved_at": "2026-11-28T23:58:18.690469+08:00",
+      "type": "dict",
+      "keys": [
+        "status",
+        "speed",
+        "count",
+        "data"
+      ],
+      "status": "success"
+    },
+    {
+      "file": "government_71h.json",
+      "bytes": 424253,
+      "sha256": "cf9fcc9305097b848ccaa670a57a97fb4cb024e85272effed3aed880bee72768",
+      "saved_at": "2026-11-28T23:58:19.842903+08:00",
+      "type": "dict",
+      "keys": [
+        "status",
+        "speed",
+        "count",
+        "data"
+      ],
+      "status": "success"
+    },
+    {
+      "file": "index.html",
+      "bytes": 53890,
+      "sha256": "33a45ffa10c07e59f5120e62990e3f77f627ed0e66ccbe179e408136004b8b3a",
+      "saved_at": "2026-11-28T23:54:42.471092+08:00"
+    },
+    {
+      "file": "national_1h.json",
+      "bytes": 54,
+      "sha256": "dbb292c1c65a91eb9334086ef4e6db315e5a0909286cc46630722e0ed5acccf3",
+      "saved_at": "2026-11-28T23:58:20.939392+08:00",
+      "type": "dict",
+      "keys": [
+        "status",
+        "speed",
+        "count",
+        "data"
+      ],
+      "status": "success"
+    },
+    {
+      "file": "national_71h.json",
+      "bytes": 1751,
+      "sha256": "1d7ce9eff17a599296cf8074726c4c0e305daa37a75603ba9e2cee055e73dd60",
+      "saved_at": "2026-11-28T23:58:22.030411+08:00",
+      "type": "dict",
+      "keys": [
+        "status",
+        "speed",
+        "count",
+        "data"
+      ],
+      "status": "success"
+    },
+    {
+      "file": "network.json",
+      "bytes": 2169,
+      "sha256": "ae4bdbf0880b2d5d4b5edbcd2661b7c3b7d96e5672ea2f380500cc01dc794a9f",
+      "saved_at": "2026-11-28T23:55:48.596931+08:00"
+    },
+    {
+      "file": "network_003.json",
+      "bytes": 9374,
+      "sha256": "db70749a748b1846156bd0ef6d4652c1c85687d57ac52d39faae7b56a6d88d32",
+      "saved_at": "2026-11-28T23:55:29.202114+08:00",
+      "type": "list",
+      "records": 92,
+      "first_record_keys": [
+        "_id",
+        "desc",
+        "lat",
+        "lon",
+        "name"
+      ]
+    },
+    {
+      "file": "network_004.json",
+      "bytes": 1282045,
+      "sha256": "df06bf5c6b6c63605d12ad6a29bf3236c7abaedf831e32371c87fbb88a66631f",
+      "saved_at": "2026-11-28T23:55:29.644753+08:00",
+      "type": "list",
+      "records": 11999,
+      "first_record_keys": [
+        "_id",
+        "desc",
+        "lat",
+        "lon",
+        "name"
+      ]
+    },
+    {
+      "file": "runtime.json",
+      "bytes": 2877,
+      "sha256": "4bc2c9edbaf93bd0ad12d99736f6fca93369a4897d2df84538f4fdd5b441cb31",
+      "saved_at": "2026-11-28T23:55:48.596931+08:00"
+    },
+    {
+      "file": "school_1h.json",
+      "bytes": 20,
+      "sha256": "95688c7a27a995eabac242c52a995287194f899d927c5ba4f46947427f2d86b0",
+      "saved_at": "2026-11-28T23:58:23.129285+08:00",
+      "type": "dict",
+      "keys": [
+        "status"
+      ],
+      "status": "no_data"
+    },
+    {
+      "file": "school_71h.json",
+      "bytes": 20,
+      "sha256": "95688c7a27a995eabac242c52a995287194f899d927c5ba4f46947427f2d86b0",
+      "saved_at": "2026-11-28T23:58:24.256129+08:00",
+      "type": "dict",
+      "keys": [
+        "status"
+      ],
+      "status": "no_data"
+    },
+    {
+      "file": "school_current.json",
+      "bytes": 20,
+      "sha256": "95688c7a27a995eabac242c52a995287194f899d927c5ba4f46947427f2d86b0",
+      "saved_at": "2026-11-28T23:58:14.918843+08:00",
+      "type": "dict",
+      "keys": [
+        "status"
+      ],
+      "status": "no_data"
+    },
+    {
+      "file": "school_stations.json",
+      "bytes": 3130923,
+      "sha256": "d1c7db33598120ca9878629dbdff98e6ba87cb48bb78e5703fed5e225f9131d7",
+      "saved_at": "2026-11-28T23:58:13.708237+08:00",
+      "type": "list",
+      "records": 5589,
+      "first_record_keys": [
+        "_id",
+        "project",
+        "projectType",
+        "name",
+        "desc",
+        "type",
+        "lat",
+        "lon",
+        "attributes",
+        "updateTime",
+        "reference",
+        "display",
+        "manufacturerId",
+        "mobile",
+        "outdoor",
+        "pm2_5",
+        "temperature",
+        "humidity",
+        "location",
+        "adminDistinct",
+        "key"
+      ]
+    },
+    {
+      "file": "script_2.js",
+      "bytes": 1949602,
+      "sha256": "65025427f0099f073c6a95c465a8e71360c0c41369fe60aa6ac84a56d5f6d485",
+      "saved_at": "2026-11-28T23:54:42.987855+08:00"
+    }
+  ],
+  "note": "HTML/JS full snapshots are local inspection files and ignored by Git; hashes retained. API JSON evidence is real."
+}

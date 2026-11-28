@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://wot.moenv.gov.tw/Layer/get_json?url=http%3A%2F%2F10.0.18.30%2Fapi%2Fv1%2Fdevice%2Fnational_hr%3Ffields%3Dlon%2Clat%2Cdesc%2Cname",
+    "method": "GET",
+    "status": 200,
+    "resource_type": "xhr",
+    "body_file": "network_003.json"
+  },
+  {
+    "url": "https://wot.moenv.gov.tw/Layer/get_json?url=http%3A%2F%2F10.0.18.30%2Fapi%2Fv1%2Fdevice%2Fiot%3Ffields%3Dlon%2Clat%2Cdesc%2Cname%26display%3Dtrue",
+    "method": "GET",
+    "status": 200,
+    "resource_type": "xhr",
+    "body_file": "network_004.json"
+  }
+]

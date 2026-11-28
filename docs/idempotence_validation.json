@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-11-29T00:17:46.442643+08:00",
+  "hour": "2026-11-26T02:00:00+08:00",
+  "history_byte_identical": true,
+  "history_hashes": {
+    "data\\processed\\taichung_air_2026-11.csv": "f93fc48ce3248ac901449e05012f7dde178b8bfe839c8527e064b0996aa1a179"
+  },
+  "new_records": 0,
+  "duplicate_records": 13891,
+  "api_failed_attempts": 0
+}

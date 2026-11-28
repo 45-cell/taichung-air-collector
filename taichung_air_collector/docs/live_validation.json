@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-11-29T00:18:12.700857+08:00",
+  "baseline_records": 29108,
+  "total_records": 43005,
+  "new_history_records": 13897,
+  "all_baseline_records_preserved": true,
+  "duplicate_keys": 0,
+  "all_coordinates_in_taichung": true,
+  "all_times_utc8": true,
+  "csv_fields": [
+    "station_id",
+    "name",
+    "tier",
+    "scale_level",
+    "agency",
+    "district",
+    "lon",
+    "lat",
+    "aqi",
+    "pm25",
+    "pm10",
+    "o3",
+    "timestamp",
+    "collected_at"
+  ],
+  "latest_stations": 1180,
+  "pm25_valid_records": 43005,
+  "earliest": "2026-11-26T02:00:00+08:00",
+  "latest": "2026-11-29T00:00:00+08:00"
+}

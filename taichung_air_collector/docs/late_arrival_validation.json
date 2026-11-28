@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-11-29T00:16:55+08:00",
+  "requested_hour": "2026-11-28T22:00:00+08:00",
+  "earlier_national_response": "success with empty data",
+  "later_national_decoded_records": 6,
+  "added_records": 6,
+  "duplicate_records": 13987,
+  "api_failed_attempts": 0,
+  "finding": "A stable-hour replay assumption was disproved by real delayed national data. Collector correctly appended six new keys and retained earlier rows. Final byte-identical replay uses the older saved hour."
+}

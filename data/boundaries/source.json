@@ -1,0 +1,9 @@
+{
+  "url": "https://www.tgos.tw/tgos/VirtualDir/Product/3fe61d4a-ca23-4f45-8aca-4a536f40f290/%E9%84%89%28%E9%8E%AE%E3%80%81%E5%B8%82%E3%80%81%E5%8D%80%29%E7%95%8C%E7%B7%9A1140318.zip",
+  "dataset": "https://data.gov.tw/dataset/7441",
+  "license": "政府資料開放授權條款第1版",
+  "source_crs": "EPSG:3824",
+  "output_crs": "EPSG:4326",
+  "zip_sha256": "c5dc6c0f9a8cc1aad6758a0a6fb81b203718b37f42c5aa8e684262ca24a7d9dd",
+  "districts": 29
+}

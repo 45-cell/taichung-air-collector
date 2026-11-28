@@ -1,0 +1,23 @@
+timezone: Asia/Taipei
+interval_minutes: 60
+sources: [government, school, national]
+http:
+  timeout_seconds: 45
+  attempts: 4
+  interval_seconds: 1.0
+  backoff_seconds: 2
+  max_retry_after_seconds: 120
+history:
+  available_hours: 72
+  initial_hours: 3
+  repair_hours: 72
+  refresh_recent_hours: 3
+  gap_retry_hours: 6
+  max_blocks_per_run: 30
+quality:
+  stale_hours: 3
+  high_pm25: 300
+retention:
+  raw_days: 7
+  report_days: 30
+  raw_max_mb: 200

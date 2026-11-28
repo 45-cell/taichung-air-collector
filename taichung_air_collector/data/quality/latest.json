@@ -1,0 +1,233 @@
+{
+  "collected_at": "2026-11-29T00:17:33.097466+08:00",
+  "discovered_stations": 2003,
+  "stations_by_type": {
+    "government_micro": 1387,
+    "school": 608,
+    "national": 8
+  },
+  "stations_by_district": {
+    "中區": 10,
+    "北區": 52,
+    "北屯區": 94,
+    "南區": 31,
+    "南屯區": 95,
+    "后里區": 60,
+    "和平區": 21,
+    "外埔區": 27,
+    "大安區": 27,
+    "大甲區": 107,
+    "大肚區": 69,
+    "大里區": 108,
+    "大雅區": 55,
+    "太平區": 116,
+    "新社區": 40,
+    "東勢區": 50,
+    "東區": 35,
+    "梧棲區": 141,
+    "沙鹿區": 92,
+    "清水區": 69,
+    "潭子區": 74,
+    "烏日區": 56,
+    "石岡區": 17,
+    "神岡區": 74,
+    "西區": 33,
+    "西屯區": 211,
+    "豐原區": 84,
+    "霧峰區": 67,
+    "龍井區": 88
+  },
+  "stations_by_district_and_type": {
+    "中區": {
+      "government_micro": 7,
+      "school": 3
+    },
+    "北區": {
+      "government_micro": 27,
+      "school": 25
+    },
+    "北屯區": {
+      "government_micro": 50,
+      "school": 44
+    },
+    "南區": {
+      "government_micro": 17,
+      "school": 14
+    },
+    "南屯區": {
+      "government_micro": 66,
+      "school": 28,
+      "national": 1
+    },
+    "后里區": {
+      "government_micro": 45,
+      "school": 15
+    },
+    "和平區": {
+      "government_micro": 8,
+      "school": 12,
+      "national": 1
+    },
+    "外埔區": {
+      "government_micro": 16,
+      "school": 11
+    },
+    "大安區": {
+      "government_micro": 19,
+      "school": 8
+    },
+    "大甲區": {
+      "government_micro": 77,
+      "school": 30
+    },
+    "大肚區": {
+      "government_micro": 52,
+      "school": 17
+    },
+    "大里區": {
+      "government_micro": 69,
+      "school": 38,
+      "national": 1
+    },
+    "大雅區": {
+      "government_micro": 37,
+      "school": 18
+    },
+    "太平區": {
+      "government_micro": 80,
+      "school": 36
+    },
+    "新社區": {
+      "government_micro": 23,
+      "school": 17
+    },
+    "東勢區": {
+      "government_micro": 25,
+      "school": 25
+    },
+    "東區": {
+      "government_micro": 22,
+      "school": 13
+    },
+    "梧棲區": {
+      "government_micro": 123,
+      "school": 18
+    },
+    "沙鹿區": {
+      "government_micro": 69,
+      "school": 22,
+      "national": 1
+    },
+    "清水區": {
+      "government_micro": 41,
+      "school": 28
+    },
+    "潭子區": {
+      "government_micro": 57,
+      "school": 17
+    },
+    "烏日區": {
+      "government_micro": 37,
+      "school": 19
+    },
+    "石岡區": {
+      "government_micro": 13,
+      "school": 4
+    },
+    "神岡區": {
+      "government_micro": 59,
+      "school": 15
+    },
+    "西區": {
+      "government_micro": 13,
+      "school": 20
+    },
+    "西屯區": {
+      "government_micro": 169,
+      "school": 39,
+      "national": 3
+    },
+    "豐原區": {
+      "government_micro": 53,
+      "school": 30,
+      "national": 1
+    },
+    "霧峰區": {
+      "government_micro": 42,
+      "school": 25
+    },
+    "龍井區": {
+      "government_micro": 71,
+      "school": 17
+    }
+  },
+  "stations_with_observations": 1168,
+  "pm25_valid_records": 13891,
+  "missing_pm25_records": 0,
+  "missing_pollutant_cells": {
+    "aqi": 13891,
+    "pm25": 0,
+    "pm10": 13891,
+    "o3": 13891
+  },
+  "invalid_pm25_records": 0,
+  "duplicate_records": 13891,
+  "new_records": 0,
+  "revisions": 0,
+  "stale_observations": 13891,
+  "stale_latest_stations": 2,
+  "earliest_observation": "2026-11-26T02:00:00+08:00",
+  "latest_observation": "2026-11-26T02:55:00+08:00",
+  "api_failed_attempts": 0,
+  "api_requests": 6,
+  "source_status": {
+    "government": {
+      "discovered_global": 11999,
+      "discovered_taichung": 1387,
+      "blocks": 1,
+      "no_data_blocks": 0,
+      "errors": 0
+    },
+    "school": {
+      "discovered_global": 5589,
+      "discovered_taichung": 608,
+      "blocks": 1,
+      "no_data_blocks": 1,
+      "errors": 0
+    },
+    "national": {
+      "discovered_global": 92,
+      "discovered_taichung": 8,
+      "blocks": 1,
+      "no_data_blocks": 0,
+      "errors": 0
+    }
+  },
+  "gap_blocks_remaining": 216,
+  "anomaly_count": 2,
+  "timestamp_semantics": "API five-minute time slot label (national usually hourly); not raw instrument timestamp",
+  "count_scope": "Records returned and decoded in this run, before deduplication; latest is all saved observations",
+  "excluded_sources": {
+    "nongovernmental": "Frontend restricted to logged-in government users; not requested"
+  },
+  "missing_station_slots_in_repair_window": 1665291,
+  "missing_slots_note": "Assumes 5-minute slots for micro/school and 1-hour slots for national; absence is not a fabricated record",
+  "stations_without_observations": 835,
+  "latest_stations_with_valid_pm25": 1180,
+  "deferred_blocks": 0,
+  "run_status": "completed",
+  "anomalies": [
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-11-26T02:55:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "140"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-11-26T02:00:00+08:00"
+    }
+  ]
+}
