@@ -14,6 +14,10 @@ wot:government:11816167581,2026-12-02T07:35:00+08:00,high_pm25_preserved,135
 wot:government:11816167581,2026-12-02T07:40:00+08:00,high_pm25_preserved,12e
 wot:government:11816167581,2026-12-02T11:45:00+08:00,high_pm25_preserved,143
 wot:government:11816167581,2026-12-02T11:50:00+08:00,high_pm25_preserved,12e
+wot:government:11816167581,2026-12-02T19:50:00+08:00,high_pm25_preserved,192
+wot:government:11816167581,2026-12-02T20:10:00+08:00,high_pm25_preserved,12d
+wot:government:11816167581,2026-12-02T21:00:00+08:00,high_pm25_preserved,132
+wot:government:11962683782,2026-12-02T18:45:00+08:00,high_pm25_preserved,165
 wot:government:12128306316,2026-12-02T12:15:00+08:00,high_pm25_preserved,149
 wot:government:12128306316,2026-12-02T12:20:00+08:00,high_pm25_preserved,181
 wot:government:12128306316,2026-12-02T12:25:00+08:00,high_pm25_preserved,17b
@@ -22,6 +26,10 @@ wot:government:12128306316,2026-12-02T12:30:00+08:00,high_pm25_preserved,17f
 wot:government:12128306316,2026-12-02T12:35:00+08:00,high_pm25_preserved,178
 wot:government:12128306316,2026-12-02T12:40:00+08:00,high_pm25_preserved,145
 wot:government:12128306316,2026-12-02T12:50:00+08:00,high_pm25_preserved,164
+wot:government:12128306316,2026-12-02T21:10:00+08:00,high_pm25_preserved,137
+wot:government:12185744792,2026-12-02T17:05:00+08:00,high_pm25_preserved,207
+wot:government:12185744792,2026-12-02T17:10:00+08:00,high_pm25_preserved,324
+wot:government:12185744792,2026-12-02T17:15:00+08:00,high_pm25_preserved,20d
 wot:government:12801771941,2026-12-02T00:00:00+08:00,high_pm25_preserved,18f
 wot:government:12801771941,2026-12-02T00:05:00+08:00,high_pm25_preserved,18c
 wot:government:12801771941,2026-12-02T00:10:00+08:00,high_pm25_preserved,178
