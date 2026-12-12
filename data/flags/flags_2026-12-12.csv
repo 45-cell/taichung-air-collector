@@ -1,0 +1,15 @@
+station_id,timestamp,reason,raw_token
+wot:government:12801771941,2026-12-12T04:15:00+08:00,high_pm25_preserved,174
+wot:government:12801771941,2026-12-12T04:20:00+08:00,high_pm25_preserved,1ba
+wot:government:12801771941,2026-12-12T04:25:00+08:00,high_pm25_preserved,1bf
+wot:government:12801771941,2026-12-12T04:30:00+08:00,high_pm25_preserved,1b9
+wot:government:12801771941,2026-12-12T04:35:00+08:00,high_pm25_preserved,1c8
+wot:government:12801771941,2026-12-12T04:40:00+08:00,high_pm25_preserved,1f8
+wot:government:12801771941,2026-12-12T04:45:00+08:00,high_pm25_preserved,21a
+wot:government:12801771941,2026-12-12T04:50:00+08:00,high_pm25_preserved,227
+wot:government:12801771941,2026-12-12T04:55:00+08:00,high_pm25_preserved,229
+wot:government:12801771941,2026-12-12T05:00:00+08:00,high_pm25_preserved,225
+wot:government:12801771941,2026-12-12T05:05:00+08:00,high_pm25_preserved,217
+wot:government:12801771941,2026-12-12T05:10:00+08:00,high_pm25_preserved,20f
+wot:government:12801771941,2026-12-12T05:15:00+08:00,high_pm25_preserved,1e9
+wot:government:12801771941,2026-12-12T05:20:00+08:00,high_pm25_preserved,14b
