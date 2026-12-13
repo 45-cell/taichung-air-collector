@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-13T21:33:15.382207+08:00",
+  "collected_at": "2026-12-13T21:43:06.334804+08:00",
   "discovered_stations": 2003,
   "stations_by_type": {
     "government_micro": 1387,
@@ -161,60 +161,60 @@
       "school": 17
     }
   },
-  "stations_with_observations": 1180,
-  "pm25_valid_records": 133378,
+  "stations_with_observations": 1181,
+  "pm25_valid_records": 1000142,
   "missing_pm25_records": 0,
   "missing_pollutant_cells": {
-    "aqi": 133378,
+    "aqi": 1000142,
     "pm25": 0,
-    "pm10": 133378,
-    "o3": 133378
+    "pm10": 1000142,
+    "o3": 1000142
   },
   "invalid_pm25_records": 0,
-  "duplicate_records": 0,
-  "new_records": 133378,
-  "revisions": 0,
-  "stale_observations": 97218,
-  "stale_latest_stations": 11,
-  "earliest_observation": "2026-12-13T05:00:00+08:00",
-  "latest_observation": "2026-12-13T21:30:00+08:00",
-  "api_failed_attempts": 0,
-  "api_requests": 33,
+  "duplicate_records": 926803,
+  "new_records": 73339,
+  "revisions": 1158,
+  "stale_observations": 958159,
+  "stale_latest_stations": 10,
+  "earliest_observation": "2026-12-10T22:00:00+08:00",
+  "latest_observation": "2026-12-13T21:40:00+08:00",
+  "api_failed_attempts": 1,
+  "api_requests": 220,
   "source_status": {
     "government": {
       "discovered_global": 12000,
       "discovered_taichung": 1387,
-      "blocks": 10,
+      "blocks": 72,
       "no_data_blocks": 0,
       "errors": 0
     },
     "school": {
       "discovered_global": 5589,
       "discovered_taichung": 608,
-      "blocks": 10,
-      "no_data_blocks": 10,
+      "blocks": 72,
+      "no_data_blocks": 72,
       "errors": 0
     },
     "national": {
       "discovered_global": 92,
       "discovered_taichung": 8,
-      "blocks": 10,
+      "blocks": 72,
       "no_data_blocks": 2,
       "errors": 0
     }
   },
   "gap_blocks_remaining": 216,
-  "anomaly_count": 10,
+  "anomaly_count": 101,
   "timestamp_semantics": "API five-minute time slot label (national usually hourly); not raw instrument timestamp",
   "count_scope": "Records returned and decoded in this run, before deduplication; latest is all saved observations",
   "excluded_sources": {
     "nongovernmental": "Frontend restricted to logged-in government users; not requested"
   },
-  "missing_station_slots_in_repair_window": 787478,
+  "missing_station_slots_in_repair_window": 718129,
   "missing_slots_note": "Assumes 5-minute slots for micro/school and 1-hour slots for national; absence is not a fabricated record",
-  "stations_without_observations": 823,
+  "stations_without_observations": 822,
   "latest_stations_with_valid_pm25": 1189,
-  "deferred_blocks": 186,
+  "deferred_blocks": 0,
   "run_status": "completed",
   "anomalies": [
     {
@@ -231,6 +231,519 @@
       "source": "school",
       "reason": "api_no_data",
       "hour": "2026-12-13T19:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T15:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T16:00:00+08:00"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12178053912",
+      "timestamp": "2026-12-13T17:50:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "18d"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T17:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T18:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-10T22:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-10T23:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T00:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T01:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T02:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T03:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T04:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T05:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T06:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T07:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T08:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T09:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T10:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T11:00:00+08:00"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12128306316",
+      "timestamp": "2026-12-11T12:10:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "165"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12128306316",
+      "timestamp": "2026-12-11T12:15:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "144"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12128306316",
+      "timestamp": "2026-12-11T12:20:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "1c8"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12128306316",
+      "timestamp": "2026-12-11T12:25:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "1ca"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12128306316",
+      "timestamp": "2026-12-11T12:30:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "181"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12128306316",
+      "timestamp": "2026-12-11T12:35:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "185"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12128306316",
+      "timestamp": "2026-12-11T12:50:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "148"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12128306316",
+      "timestamp": "2026-12-11T12:55:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "13d"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T12:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T13:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T14:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T15:00:00+08:00"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12386052831",
+      "timestamp": "2026-12-11T16:50:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "138"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12386052831",
+      "timestamp": "2026-12-11T16:55:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "15c"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T16:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T17:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T18:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T19:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T20:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T21:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T22:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-11T23:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T00:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T01:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T02:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T03:00:00+08:00"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T04:15:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "174"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T04:20:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "1ba"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T04:25:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "1bf"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T04:30:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "1b9"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T04:35:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "1c8"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T04:40:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "1f8"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T04:45:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "21a"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T04:50:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "227"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T04:55:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "229"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T04:00:00+08:00"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T05:00:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "225"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T05:05:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "217"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T05:10:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "20f"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T05:15:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "1e9"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12801771941",
+      "timestamp": "2026-12-12T05:20:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "14b"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T05:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T06:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T07:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T08:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T09:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T10:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T11:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T12:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T13:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T14:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T15:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T16:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T17:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T18:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T19:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T20:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T21:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T22:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-12T23:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T00:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T01:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T02:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T03:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T04:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T06:00:00+08:00"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T07:00:00+08:00"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12350724872",
+      "timestamp": "2026-12-13T08:40:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "197"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12350724872",
+      "timestamp": "2026-12-13T08:45:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "3c5"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12350724872",
+      "timestamp": "2026-12-13T08:50:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "36a"
+    },
+    {
+      "source": "government",
+      "station_id": "wot:government:12350724872",
+      "timestamp": "2026-12-13T08:55:00+08:00",
+      "reason": "high_pm25_preserved",
+      "raw_token": "16f"
+    },
+    {
+      "source": "school",
+      "reason": "api_no_data",
+      "hour": "2026-12-13T08:00:00+08:00"
     },
     {
       "source": "school",
