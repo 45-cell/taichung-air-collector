@@ -1,0 +1,8 @@
+station_id,timestamp,reason,raw_token
+wot:government:11906541046,2026-12-18T03:10:00+08:00,high_pm25_preserved,12e
+wot:government:11906541046,2026-12-18T03:15:00+08:00,high_pm25_preserved,133
+wot:government:11906541046,2026-12-18T03:20:00+08:00,high_pm25_preserved,136
+wot:government:11906541046,2026-12-18T03:25:00+08:00,high_pm25_preserved,136
+wot:government:11906541046,2026-12-18T03:30:00+08:00,high_pm25_preserved,133
+wot:government:11906541046,2026-12-18T03:35:00+08:00,high_pm25_preserved,133
+wot:government:11906541046,2026-12-18T03:40:00+08:00,high_pm25_preserved,131
