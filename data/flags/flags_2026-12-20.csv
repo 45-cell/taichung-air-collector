@@ -1,0 +1,4 @@
+station_id,timestamp,reason,raw_token
+wot:government:11816167581,2026-12-20T11:30:00+08:00,high_pm25_preserved,179
+wot:government:11816167581,2026-12-20T11:35:00+08:00,high_pm25_preserved,18b
+wot:government:11982767117,2026-12-20T12:05:00+08:00,high_pm25_preserved,195
