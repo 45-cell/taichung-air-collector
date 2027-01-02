@@ -3267,7 +3267,7 @@ wot:government:11792926199,2026-12-30T11:00:00+08:00,34.083333333333336,12,μg/m
 wot:government:11792926199,2026-12-30T12:00:00+08:00,24.166666666666668,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:11792926199,2026-12-30T13:00:00+08:00,25.666666666666668,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:11792926199,2026-12-30T14:00:00+08:00,23.5,12,μg/m³,arithmetic_mean_of_available_api_slots
-wot:government:11792926199,2026-12-30T15:00:00+08:00,25.454545454545453,11,μg/m³,arithmetic_mean_of_available_api_slots
+wot:government:11792926199,2026-12-30T15:00:00+08:00,25.166666666666668,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:11792926199,2026-12-30T16:00:00+08:00,24.636363636363637,11,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:11792926199,2026-12-30T17:00:00+08:00,27.666666666666668,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:11792926199,2026-12-30T18:00:00+08:00,41.25,12,μg/m³,arithmetic_mean_of_available_api_slots
@@ -3339,7 +3339,7 @@ wot:government:11793231617,2026-12-30T11:00:00+08:00,113.41666666666667,12,μg/m
 wot:government:11793231617,2026-12-30T12:00:00+08:00,57.666666666666664,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:11793231617,2026-12-30T13:00:00+08:00,52.25,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:11793231617,2026-12-30T14:00:00+08:00,45.833333333333336,12,μg/m³,arithmetic_mean_of_available_api_slots
-wot:government:11793231617,2026-12-30T15:00:00+08:00,45.77777777777778,9,μg/m³,arithmetic_mean_of_available_api_slots
+wot:government:11793231617,2026-12-30T15:00:00+08:00,44.8,10,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:11793231617,2026-12-30T16:00:00+08:00,28.181818181818183,11,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:11793231617,2026-12-30T17:00:00+08:00,29.833333333333332,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:11793231617,2026-12-30T18:00:00+08:00,34.083333333333336,12,μg/m³,arithmetic_mean_of_available_api_slots
@@ -21308,7 +21308,7 @@ wot:government:12255915129,2026-12-30T11:00:00+08:00,8.833333333333334,12,μg/m�
 wot:government:12255915129,2026-12-30T12:00:00+08:00,6.75,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:12255915129,2026-12-30T13:00:00+08:00,6.083333333333333,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:12255915129,2026-12-30T14:00:00+08:00,7.0,11,μg/m³,arithmetic_mean_of_available_api_slots
-wot:government:12255915129,2026-12-30T15:00:00+08:00,6.636363636363637,11,μg/m³,arithmetic_mean_of_available_api_slots
+wot:government:12255915129,2026-12-30T15:00:00+08:00,7.083333333333333,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:12255915129,2026-12-30T16:00:00+08:00,11.454545454545455,11,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:12255915129,2026-12-30T17:00:00+08:00,10.5,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:12255915129,2026-12-30T18:00:00+08:00,13.166666666666666,12,μg/m³,arithmetic_mean_of_available_api_slots
@@ -24094,7 +24094,7 @@ wot:government:12332215203,2026-12-30T11:00:00+08:00,18.083333333333332,12,μg/m
 wot:government:12332215203,2026-12-30T12:00:00+08:00,17.333333333333332,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:12332215203,2026-12-30T13:00:00+08:00,18.083333333333332,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:12332215203,2026-12-30T14:00:00+08:00,19.916666666666668,12,μg/m³,arithmetic_mean_of_available_api_slots
-wot:government:12332215203,2026-12-30T15:00:00+08:00,20.666666666666668,9,μg/m³,arithmetic_mean_of_available_api_slots
+wot:government:12332215203,2026-12-30T15:00:00+08:00,21.3,10,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:12332215203,2026-12-30T16:00:00+08:00,30.333333333333332,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:12332215203,2026-12-30T17:00:00+08:00,29.166666666666668,12,μg/m³,arithmetic_mean_of_available_api_slots
 wot:government:12332215203,2026-12-30T18:00:00+08:00,26.0,12,μg/m³,arithmetic_mean_of_available_api_slots
@@ -27810,6 +27810,7 @@ wot:national:28,2026-12-30T11:00:00+08:00,11.0,1,μg/m³,arithmetic_mean_of_avai
 wot:national:28,2026-12-30T12:00:00+08:00,10.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:28,2026-12-30T13:00:00+08:00,8.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:28,2026-12-30T14:00:00+08:00,11.0,1,μg/m³,arithmetic_mean_of_available_api_slots
+wot:national:28,2026-12-30T15:00:00+08:00,13.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:28,2026-12-30T16:00:00+08:00,11.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:28,2026-12-30T17:00:00+08:00,16.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:28,2026-12-30T18:00:00+08:00,12.0,1,μg/m³,arithmetic_mean_of_available_api_slots
@@ -27832,6 +27833,7 @@ wot:national:29,2026-12-30T11:00:00+08:00,7.0,1,μg/m³,arithmetic_mean_of_avail
 wot:national:29,2026-12-30T12:00:00+08:00,8.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:29,2026-12-30T13:00:00+08:00,9.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:29,2026-12-30T14:00:00+08:00,7.0,1,μg/m³,arithmetic_mean_of_available_api_slots
+wot:national:29,2026-12-30T15:00:00+08:00,5.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:29,2026-12-30T16:00:00+08:00,11.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:29,2026-12-30T17:00:00+08:00,13.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:29,2026-12-30T18:00:00+08:00,13.0,1,μg/m³,arithmetic_mean_of_available_api_slots
@@ -27854,6 +27856,7 @@ wot:national:30,2026-12-30T11:00:00+08:00,12.0,1,μg/m³,arithmetic_mean_of_avai
 wot:national:30,2026-12-30T12:00:00+08:00,15.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:30,2026-12-30T13:00:00+08:00,13.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:30,2026-12-30T14:00:00+08:00,21.0,1,μg/m³,arithmetic_mean_of_available_api_slots
+wot:national:30,2026-12-30T15:00:00+08:00,13.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:30,2026-12-30T16:00:00+08:00,11.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:30,2026-12-30T17:00:00+08:00,11.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:30,2026-12-30T18:00:00+08:00,16.0,1,μg/m³,arithmetic_mean_of_available_api_slots
@@ -27876,6 +27879,7 @@ wot:national:31,2026-12-30T11:00:00+08:00,10.0,1,μg/m³,arithmetic_mean_of_avai
 wot:national:31,2026-12-30T12:00:00+08:00,6.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:31,2026-12-30T13:00:00+08:00,7.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:31,2026-12-30T14:00:00+08:00,9.0,1,μg/m³,arithmetic_mean_of_available_api_slots
+wot:national:31,2026-12-30T15:00:00+08:00,10.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:31,2026-12-30T16:00:00+08:00,9.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:31,2026-12-30T17:00:00+08:00,9.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:31,2026-12-30T18:00:00+08:00,13.0,1,μg/m³,arithmetic_mean_of_available_api_slots
@@ -27898,6 +27902,7 @@ wot:national:32,2026-12-30T11:00:00+08:00,17.0,1,μg/m³,arithmetic_mean_of_avai
 wot:national:32,2026-12-30T12:00:00+08:00,13.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:32,2026-12-30T13:00:00+08:00,13.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:32,2026-12-30T14:00:00+08:00,11.0,1,μg/m³,arithmetic_mean_of_available_api_slots
+wot:national:32,2026-12-30T15:00:00+08:00,7.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:32,2026-12-30T16:00:00+08:00,8.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:32,2026-12-30T17:00:00+08:00,12.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:32,2026-12-30T18:00:00+08:00,13.0,1,μg/m³,arithmetic_mean_of_available_api_slots
@@ -27920,6 +27925,7 @@ wot:national:88,2026-12-30T11:00:00+08:00,12.0,1,μg/m³,arithmetic_mean_of_avai
 wot:national:88,2026-12-30T12:00:00+08:00,18.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:88,2026-12-30T13:00:00+08:00,12.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:88,2026-12-30T14:00:00+08:00,14.0,1,μg/m³,arithmetic_mean_of_available_api_slots
+wot:national:88,2026-12-30T15:00:00+08:00,12.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:88,2026-12-30T16:00:00+08:00,14.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:88,2026-12-30T17:00:00+08:00,13.0,1,μg/m³,arithmetic_mean_of_available_api_slots
 wot:national:88,2026-12-30T18:00:00+08:00,15.0,1,μg/m³,arithmetic_mean_of_available_api_slots
